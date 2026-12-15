@@ -7,6 +7,7 @@
   <img src="https://img.shields.io/badge/Based%20in-Abidjan%20%F0%9F%87%A8%F0%9F%87%AE-f97316" alt="Based in Abidjan">
   <img src="https://img.shields.io/badge/Works%20in-English%20%C2%B7%20Fran%C3%A7ais-2dd4bf" alt="English and French">
   <img src="https://img.shields.io/badge/Remote-worldwide-818cf8" alt="Remote, worldwide">
+  <a href="#certifications"><img src="https://img.shields.io/badge/Certified-Retell%20AI%20Voice%20AI-22c55e" alt="Certified: Retell AI Voice AI"></a>
 </p>
 
 ## Hi, I'm Emmanuel 👋
@@ -37,6 +38,26 @@ I work in **English and French**, remotely, with businesses anywhere.
 | **Real-estate lead qualification & follow-up agent** | 100% lead capture accuracy · 50% less manual validation · **+61% sales** |
 | **Insurance 24/7 voice agent** | 99.9% lead accuracy · **8x faster** response to new enquiries |
 | **Mobile money KYC/AML automation** | Compliance checks and real-time ledger sync in n8n and Make |
+
+## Certifications
+
+<table>
+<tr>
+<td width="38%" valign="middle">
+<a href="assets/voice-ai-certificate-retell.jpg"><img src="assets/voice-ai-certificate-retell.jpg" alt="Voice AI Certification, AI Workshop and Retell AI, awarded to Emmanuel Nyong Emenyi"></a>
+</td>
+<td valign="middle">
+
+### 🎙️ Voice AI Certification
+**AI Workshop × Retell AI** · Issued July 13, 2026
+
+Conversational design, AI-assisted voice workflows, integration best practices, and deploying voice-driven systems with **Retell AI**.
+
+Certificate ID: `RAI-AIW-250602-01`
+
+</td>
+</tr>
+</table>
 
 ## Featured work
 
