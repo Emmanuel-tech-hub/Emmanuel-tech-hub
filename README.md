@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/LinkedIn-Emmanuel%20Nyong-0A66C2?logo=linkedin&logoColor=white" alt="LinkedIn: Emmanuel Nyong">
+  <a href="https://www.linkedin.com/in/emmanuel-nyong-24399638b"><img src="https://img.shields.io/badge/LinkedIn-Emmanuel%20Nyong-0A66C2?logo=linkedin&logoColor=white" alt="LinkedIn: Emmanuel Nyong"></a>
   <img src="https://img.shields.io/badge/Based%20in-Abidjan%20%F0%9F%87%A8%F0%9F%87%AE-f97316" alt="Based in Abidjan">
   <img src="https://img.shields.io/badge/Works%20in-English%20%C2%B7%20Fran%C3%A7ais-2dd4bf" alt="English and French">
   <img src="https://img.shields.io/badge/Remote-worldwide-818cf8" alt="Remote, worldwide">
@@ -89,5 +89,5 @@ I'm the **Community Growth & Engagement Lead at AI Workshop**, where I help memb
 
 ## Let's talk
 
-If leads are slipping through the cracks, or you're not sure whether AI recommends your business, send me a message on **LinkedIn (Emmanuel Nyong)**.
+If leads are slipping through the cracks, or you're not sure whether AI recommends your business, send me a message on **[LinkedIn](https://www.linkedin.com/in/emmanuel-nyong-24399638b)**.
 *Je réponds aussi en français.*
