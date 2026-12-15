@@ -20,13 +20,15 @@ I work in **English and French**, remotely, with businesses anywhere.
 
 ## What I build
 
-| | |
+| Service | What it does for you |
 | --- | --- |
 | 🎯 **Lead capture & follow-up** | Every enquiry captured, validated, stored in your CRM and followed up in seconds |
 | 📞 **AI voice agents** | Inbound and outbound agents that answer 24/7, qualify callers and book appointments |
 | 💬 **WhatsApp & support agents** | Agents that answer customer questions and hand over to a human when needed |
 | ⚙️ **CRM & workflow automation** | n8n, Make and Zapier workflows connecting the tools you already use |
 | 🔎 **GEO / AI-search visibility** | Making sure ChatGPT, Perplexity and Google AI recommend your business |
+| ⚡ **SPARK, AI social media employee** | Drafts your posts, watches comments, answers DMs and helps turn conversations into leads. You approve before anything goes out |
+| 🧠 **Jarvis, AI voice assistant** | A voice-driven second brain that answers from your notes and runs Gmail, Calendar, Sheets, Telegram and reminder calls for you, on your own computer |
 
 ## Results
 
